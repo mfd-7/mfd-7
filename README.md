@@ -1,6 +1,6 @@
 # MD. Muhtasim Fuad
 
-Computer Science and Engineering undergraduate at **BRAC University** focused on **Cybersecurity**, **AI & Machine Learning**, and **Full-Stack Web Development**. I build secure, data-driven software systems across web platforms, defensive tooling, and predictive modeling.
+I'm a Computer Science and Engineering student at **BRAC University** focused on **Cybersecurity**, **AI & Machine Learning** and **Full-Stack Web Development**. I enjoy building practical, secure and data-driven software across web platforms, defensive tools and predictive models.
 
 **Portfolio:** [muhtasim-fuad.vercel.app](https://muhtasim-fuad.vercel.app) &nbsp;|&nbsp; **Location:** Dhaka, Bangladesh &nbsp;|&nbsp; **GitHub:** [github.com/mfd-7](https://github.com/mfd-7)
 
@@ -8,25 +8,25 @@ Computer Science and Engineering undergraduate at **BRAC University** focused on
 
 ## Cybersecurity
 
-Defensive security engineering, threat detection, and ML-assisted monitoring.
+Defensive security engineering, threat monitoring and ML-assisted attack detection.
 
 | Project | Type | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **[cyber-threat-tracker](https://github.com/mfd-7/cyber-threat-tracker)** | Solo | Python, Flask, MySQL, scikit-learn, HTML | Mini-SIEM honeypot decoy capturing attacker IPs, submitted credentials, and timestamps, paired with a Decision Tree classifier to flag high-threat login attempts. | [Repo](https://github.com/mfd-7/cyber-threat-tracker) |
+| **[cyber-threat-tracker](https://github.com/mfd-7/cyber-threat-tracker)** | Solo | Python, Flask, MySQL, scikit-learn, HTML | Mini-SIEM honeypot decoy that captures attacker IPs, credentials and timestamps, using a Decision Tree model to flag high-threat login attempts. | [Repo](https://github.com/mfd-7/cyber-threat-tracker) |
 
-**Focus & Tools:** Honeypots, Mini-SIEM Concepts, Threat Logging, Linux, SQL, Decision Tree Threat Classification
+**Focus & Tools:** Honeypots, Mini-SIEM, Threat Logging, Linux, SQL and Decision Tree Classification
 
 ---
 
 ## AI & Machine Learning
 
-Applied supervised and unsupervised modeling, leakage-free evaluation, and reproducible experimentation. *(Upcoming ML projects will be grouped under this section.)*
+Supervised and unsupervised modeling with clean validation and reproducible notebooks. Future ML projects will be added here.
 
 | Project | Type | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Predicting-Term-Deposit-Subscriptions](https://github.com/mfd-7/Predicting-Term-Deposit-Subscriptions)** | Solo | Python, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Jupyter | Pre-call binary classification (Decision Tree, Logistic Regression, KNN, Naive Bayes, MLP) with Stratified 5-Fold CV, `GridSearchCV`, F1 cut-off tuning, K-Means clustering, and an IEEE two-column report on the UCI Bank Marketing dataset (`41,188` records; best AUC `0.7983`). | [Repo](https://github.com/mfd-7/Predicting-Term-Deposit-Subscriptions) |
+| **[Predicting-Term-Deposit-Subscriptions](https://github.com/mfd-7/Predicting-Term-Deposit-Subscriptions)** | Solo | Python, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Jupyter | Pre-call bank term deposit prediction comparing five models (Decision Tree, Logistic Regression, KNN, Naive Bayes and MLP) with Stratified 5-Fold CV, `GridSearchCV`, F1 cut-off tuning, K-Means clustering and an IEEE two-column report on 41,188 UCI records (best AUC `0.7983`). | [Repo](https://github.com/mfd-7/Predicting-Term-Deposit-Subscriptions) |
 
-**Skills:** Exploratory Data Analysis, Feature Engineering, Imbalanced Classification, Hyperparameter Tuning, Cross-Validation, K-Means Clustering, PCA
+**Skills:** EDA, Feature Engineering, Imbalanced Classification, Hyperparameter Tuning, Cross-Validation, K-Means Clustering and PCA
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -40,23 +40,22 @@ Applied supervised and unsupervised modeling, leakage-free evaluation, and repro
 
 ## MERN Stack & Full-Stack Web Development
 
-Production web applications across **MERN (MongoDB, Express, React, Node.js)**, **React + Django / FastAPI**, and **PHP / SQL**.
+Web applications built with **MERN (MongoDB, Express, React and Node.js)**, **React + Django / FastAPI** and **PHP / MySQL**.
 
 ### Individual Projects
 
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **[Engineering-Solutions-](https://github.com/mfd-7/Engineering-Solutions-)** | React 19, Vite, Three.js, Django REST Framework | Enterprise web platform featuring fire safety, mechanical, and LPG engineering specifications, interactive 3D equipment visualization, and quote processing. | [Repo](https://github.com/mfd-7/Engineering-Solutions-) &middot; [Live](https://engineering-solutions-puce.vercel.app) |
-| **[Portfolio](https://github.com/mfd-7/Portfolio)** | React 19, Vite, Tailwind CSS v4, Django REST Framework | Personal engineering portfolio highlighting software projects, security work, and academic credentials. | [Repo](https://github.com/mfd-7/Portfolio) &middot; [Live](https://muhtasim-fuad.vercel.app) |
-| **[Foundation_Program_JS](https://github.com/mfd-7/Foundation_Program_JS)** | JavaScript | Structured JavaScript practice exercises covering core language fundamentals (`module_1`, `module_2`). | [Repo](https://github.com/mfd-7/Foundation_Program_JS) |
+| **[Engineering-Solutions-](https://github.com/mfd-7/Engineering-Solutions-)** | React 19, Vite, Three.js, Django REST Framework | Enterprise web platform for fire safety, mechanical and LPG engineering specs with interactive 3D visualization and client quote processing. | [Repo](https://github.com/mfd-7/Engineering-Solutions-) &middot; [Live](https://engineering-solutions-puce.vercel.app) |
+| **[Portfolio](https://github.com/mfd-7/Portfolio)** | React 19, Vite, Tailwind CSS v4, Django REST Framework | Personal engineering portfolio showcasing software projects, security work and academic background. | [Repo](https://github.com/mfd-7/Portfolio) &middot; [Live](https://muhtasim-fuad.vercel.app) |
 
 ### Collaborative / Group Projects
 
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **[InternPrangon](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps)** | MongoDB, Express 5, React 19, TypeScript, Node.js, Tailwind CSS v4 | Full-stack **MERN** internship platform connecting students with verified companies, featuring applications, peer reviews, stipend insights, and JWT authentication. | [Repo](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps) &middot; [Live](https://internprangon.vercel.app) |
-| **[KaajShongi](https://github.com/mosheeurrahman/kaaj-shongi)** | React 19, Vite, FastAPI, Python, PostgreSQL (Neon), WebSockets | Full-stack service booking platform connecting customers with local service providers, complete with real-time chat, OTP verification, and PDF invoicing. | [Repo](https://github.com/mosheeurrahman/kaaj-shongi) &middot; [Live](https://kaajshongi.vercel.app/) |
-| **[Event Management System](https://github.com/Saif-Altaf/event-management)** | PHP, MySQL, CSS, XAMPP | Role-based web system with user dashboard, admin panel, and relational SQL database setup for managing events. | [Repo](https://github.com/Saif-Altaf/event-management) |
+| **[InternPrangon](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps)** | MongoDB, Express 5, React 19, TypeScript, Node.js, Tailwind CSS v4 | Full-stack **MERN** internship platform connecting students with verified companies, complete with applications, peer reviews, stipend data and JWT auth. | [Repo](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps) &middot; [Live](https://internprangon.vercel.app) |
+| **[KaajShongi](https://github.com/mosheeurrahman/kaaj-shongi)** | React 19, Vite, FastAPI, Python, PostgreSQL (Neon), WebSockets | Full-stack service booking platform connecting customers with local providers featuring real-time chat, OTP verification and PDF invoices. | [Repo](https://github.com/mosheeurrahman/kaaj-shongi) &middot; [Live](https://kaajshongi.vercel.app/) |
+| **[Event Management System](https://github.com/Saif-Altaf/event-management)** | PHP, MySQL, CSS, XAMPP | Role-based web application with user dashboard, admin panel and relational SQL database setup for managing events. | [Repo](https://github.com/Saif-Altaf/event-management) |
 
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -75,19 +74,34 @@ Production web applications across **MERN (MongoDB, Express, React, Node.js)**, 
 
 ---
 
+## Python & Computer Graphics
+
+Standalone Python engineering and 3D graphics projects.
+
+| Project | Type | Stack | Summary | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Aegis: Domain of Echoes](https://github.com/Hibrul-Anam-Prantik/Aegis-Domain-of-Echoes)** | Group | Python, PyOpenGL | 3D arena-defense game (*Mainkar Chipay*) built from scratch in Python and PyOpenGL without a game engine, featuring custom 3D animation and packaged builds for Windows and macOS. | [Repo](https://github.com/Hibrul-Anam-Prantik/Aegis-Domain-of-Echoes) |
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL" />
+</p>
+
+---
+
 ## Network Engineering
 
-Dedicated space for upcoming computer networking labs, topology designs, protocol analysis, and routing/switching projects.
+Cisco Packet Tracer topologies, cabling assessments, architecture notes and data center certifications.
 
-- **Status:** Projects and lab repositories will be added here as coursework and hands-on labs progress.
+| Repository | Stack / Tools | Summary | Links |
+| :--- | :--- | :--- | :--- |
+| **[Network-Engineering](https://github.com/mfd-7/Network-Engineering)** | Cisco Packet Tracer, Networking Fundamentals | Organized Packet Tracer labs (`.pkt`, `.pka`, `.pksz`), Module 1 and 2 assignments, cabling lab assessment, lecture notes and Cisco / Schneider Electric certificates. | [Repo](https://github.com/mfd-7/Network-Engineering) |
 
 ---
 
 ## Data Structures & Algorithms (DSA)
 
-Dedicated space for upcoming algorithm implementations, data structure libraries, and problem-solving repositories.
-
-- **Status:** Structured implementations and competitive programming repositories will be added here.
+Dedicated space for upcoming algorithm implementations, data structure libraries and problem-solving repositories.
 
 ---
 
@@ -107,6 +121,6 @@ Dedicated space for upcoming algorithm implementations, data structure libraries
 
 ## GitHub Overview
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=mfd-7&show_icons=true&theme=github_dark&hide_border=true" alt="mfd-7 GitHub stats" />
-</p>
+<a href="https://github.com/mfd-7">
+  <img src="./assets/github-stats.svg" alt="mfd-7 GitHub overview" />
+</a>
