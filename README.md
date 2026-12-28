@@ -74,7 +74,7 @@ Web applications built with **MERN (MongoDB, Express, React and Node.js)**, **Re
 
 ---
 
-## Python & Computer Graphics
+## Python
 
 Standalone Python engineering and 3D graphics projects.
 
@@ -85,6 +85,25 @@ Standalone Python engineering and 3D graphics projects.
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL" />
+</p>
+
+---
+
+## C
+
+Systems programming, operating system kernels and low-level C coursework.
+
+| Project | Type | Stack | Summary | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **[xv6-Operating-System](https://github.com/mfd-7/xv6-Operating-System)** | Group & Solo | C, xv6-riscv, QEMU, Linux | Custom **xv6-riscv** extensions covering a CSE321 process monitoring system call suite (`ps`, `sleep`, `psinfo`, `psfilter`, `pscount` and `psstat`, plus `pstest`) and a ticket-based lottery CPU scheduler assignment (`settickets`). | [Repo](https://github.com/mfd-7/xv6-Operating-System) |
+
+**Focus & Tools:** Operating Systems, Custom System Calls, CPU Scheduling, POSIX Threads, Semaphores and QEMU
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/RISC--V-283272?style=flat-square&logo=riscv&logoColor=white" alt="RISC-V" />
+  <img src="https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white" alt="QEMU" />
 </p>
 
 ---
