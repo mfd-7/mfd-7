@@ -1,8 +1,8 @@
 # MD. Muhtasim Fuad
 
-I'm a Computer Science and Engineering student at **BRAC University** focused on **Cybersecurity**, **AI & Machine Learning** and **Full-Stack Web Development**. I enjoy building practical, secure and data-driven software across web platforms, defensive tools and predictive models.
+I'm a Computer Science and Engineering student at **BRAC University** focused on **Cybersecurity**, **AI & Machine Learning**, **Full-Stack Web Development**, **Network Engineering** and **Systems Programming in C**. I build practical, secure and data-driven software across web platforms, defensive tools, predictive models, network topologies and OS kernel extensions.
 
-**Portfolio:** [muhtasim-fuad.vercel.app](https://muhtasim-fuad.vercel.app) &nbsp;|&nbsp; **Location:** Dhaka, Bangladesh &nbsp;|&nbsp; **GitHub:** [github.com/mfd-7](https://github.com/mfd-7)
+[Portfolio](https://muhtasim-fuad.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/real-muhtasim-fuad) &nbsp;|&nbsp; [Email](mailto:muhtasimfuad3570@gmail.com) &nbsp;|&nbsp; Dhaka, Bangladesh
 
 ---
 
@@ -12,7 +12,7 @@ Defensive security engineering, threat monitoring and ML-assisted attack detecti
 
 | Project | Type | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **[cyber-threat-tracker](https://github.com/mfd-7/cyber-threat-tracker)** | Solo | Python, Flask, MySQL, scikit-learn, HTML | Mini-SIEM honeypot decoy that captures attacker IPs, credentials and timestamps, using a Decision Tree model to flag high-threat login attempts. | [Repo](https://github.com/mfd-7/cyber-threat-tracker) |
+| **[cyber-threat-tracker](https://github.com/mfd-7/cyber-threat-tracker)** | Solo | Python, Flask, MySQL, scikit-learn, Chart.js | Mini-SIEM honeypot decoy capturing attacker IPs, credentials and timestamps with a Decision Tree model flagging high-threat login attempts on a live dashboard. | [Repo](https://github.com/mfd-7/cyber-threat-tracker) |
 
 **Focus & Tools:** Honeypots, Mini-SIEM, Threat Logging, Linux, SQL and Decision Tree Classification
 
@@ -20,7 +20,7 @@ Defensive security engineering, threat monitoring and ML-assisted attack detecti
 
 ## AI & Machine Learning
 
-Supervised and unsupervised modeling with clean validation and reproducible notebooks. Future ML projects will be added here.
+Supervised and unsupervised modeling with leakage-free validation and reproducible notebooks.
 
 | Project | Type | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- | :--- |
@@ -47,14 +47,14 @@ Web applications built with **MERN (MongoDB, Express, React and Node.js)**, **Re
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
 | **[Engineering-Solutions-](https://github.com/mfd-7/Engineering-Solutions-)** | React 19, Vite, Three.js, Django REST Framework | Enterprise web platform for fire safety, mechanical and LPG engineering specs with interactive 3D visualization and client quote processing. | [Repo](https://github.com/mfd-7/Engineering-Solutions-) &middot; [Live](https://engineering-solutions-puce.vercel.app) |
-| **[Portfolio](https://github.com/mfd-7/Portfolio)** | React 19, Vite, Tailwind CSS v4, Django REST Framework | Personal engineering portfolio showcasing software projects, security work and academic background. | [Repo](https://github.com/mfd-7/Portfolio) &middot; [Live](https://muhtasim-fuad.vercel.app) |
+| **[Portfolio](https://github.com/mfd-7/Portfolio)** | React 19, Vite, Tailwind CSS v4, Django REST Framework | Personal engineering portfolio showcasing software projects, security work, networking credentials and academic background. | [Repo](https://github.com/mfd-7/Portfolio) &middot; [Live](https://muhtasim-fuad.vercel.app) |
 
 ### Collaborative / Group Projects
 
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
 | **[InternPrangon](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps)** | MongoDB, Express 5, React 19, TypeScript, Node.js, Tailwind CSS v4 | Full-stack **MERN** internship platform connecting students with verified companies, complete with applications, peer reviews, stipend data and JWT auth. | [Repo](https://github.com/NFS001/InternPrangon---Smart-Choices-for-Your-First-Steps) &middot; [Live](https://internprangon.vercel.app) |
-| **[KaajShongi](https://github.com/mosheeurrahman/kaaj-shongi)** | React 19, Vite, FastAPI, Python, PostgreSQL (Neon), WebSockets | Full-stack service booking platform connecting customers with local providers featuring real-time chat, OTP verification and PDF invoices. | [Repo](https://github.com/mosheeurrahman/kaaj-shongi) &middot; [Live](https://kaajshongi.vercel.app/) |
+| **[KaajShongi](https://github.com/mosheeurrahman/kaaj-shongi)** | React 19, Vite, FastAPI, Python, PostgreSQL (Neon), WebSockets | Full-stack service booking platform connecting customers with local providers featuring real-time chat, OTP verification, PDF invoices and Stripe Sandbox flow. | [Repo](https://github.com/mosheeurrahman/kaaj-shongi) &middot; [Live](https://kaajshongi.vercel.app/) |
 | **[Event Management System](https://github.com/Saif-Altaf/event-management)** | PHP, MySQL, CSS, XAMPP | Role-based web application with user dashboard, admin panel and relational SQL database setup for managing events. | [Repo](https://github.com/Saif-Altaf/event-management) |
 
 <p>
@@ -114,7 +114,16 @@ Cisco Packet Tracer topologies, cabling assessments, architecture notes and data
 
 | Repository | Stack / Tools | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **[Network-Engineering](https://github.com/mfd-7/Network-Engineering)** | Cisco Packet Tracer, Networking Fundamentals | Organized Packet Tracer labs (`.pkt`, `.pka`, `.pksz`), Module 1 and 2 assignments, cabling lab assessment, lecture notes and Cisco / Schneider Electric certificates. | [Repo](https://github.com/mfd-7/Network-Engineering) |
+| **[Network-Engineering](https://github.com/mfd-7/Network-Engineering)** | Cisco Packet Tracer, Networking Fundamentals | Organized Packet Tracer labs (`.pkt`, `.pka` and `.pksz`), Module 1 and 2 assignments, cabling lab assessment, lecture notes and data center study materials. | [Repo](https://github.com/mfd-7/Network-Engineering) |
+
+**Certifications:**
+- **Getting Started with Cisco Packet Tracer** — Cisco Networking Academy *(Dec 2026)*
+- **An Overview of Data Center Physical Infrastructure** — Schneider Electric University *(Dec 2026)*
+
+<p>
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco" />
+  <img src="https://img.shields.io/badge/Schneider_Electric-3DCD58?style=flat-square&logo=schneiderelectric&logoColor=white" alt="Schneider Electric" />
+</p>
 
 ---
 
@@ -130,6 +139,7 @@ Dedicated space for upcoming algorithm implementations, data structure libraries
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
