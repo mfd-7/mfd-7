@@ -95,7 +95,7 @@ Systems programming, operating system kernels and low-level C coursework.
 
 | Project | Type | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **[xv6-Operating-System](https://github.com/mfd-7/xv6-Operating-System)** | Group & Solo | C, xv6-riscv, QEMU, Linux | Custom **xv6-riscv** extensions covering a CSE321 process monitoring system call suite (`ps`, `sleep`, `psinfo`, `psfilter`, `pscount` and `psstat`, plus `pstest`) and a ticket-based lottery CPU scheduler assignment (`settickets`). | [Repo](https://github.com/mfd-7/xv6-Operating-System) |
+| **[xv6-Operating-System](https://github.com/mfd-7/xv6-Operating-System)** | Solo | C, xv6-riscv, QEMU, Linux | Custom **xv6-riscv** extensions covering a CSE321 process monitoring system call suite (`ps`, `sleep`, `psinfo`, `psfilter`, `pscount` and `psstat`, plus `pstest`) and a ticket-based lottery CPU scheduler assignment (`settickets`). | [Repo](https://github.com/mfd-7/xv6-Operating-System) |
 
 **Focus & Tools:** Operating Systems, Custom System Calls, CPU Scheduling, POSIX Threads, Semaphores and QEMU
 
